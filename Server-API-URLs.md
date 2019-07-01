@@ -3,4 +3,4 @@
 |---|-------------------|-------------------|--------|---------------------|
 |`/login`|username, password||json: models.Response|logged in user as “models.Account” object|
 |`/sign_up`|username, password||json: models.Response|signed up user as “models.Account” object|
-|`/shop/search`|token|search, type|json: models.Response|signed up user as “models.Account” object|
+|`/shop/search`|token|search, type|json: models.Response|list of cards as a HashMap|
