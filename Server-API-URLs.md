@@ -20,6 +20,9 @@
 |`/collection/add_card_to_deck`|token, deck_name, card_name||deck after adding card|
 |`/collection/get_deck`|token, deck_name||requested deck|
 |`/collection/remove_deck`|token, deck_name, card_name||logged in user|
+|`/collection/remove_card_from_deck`|token, deck_name, card_name||deck after removing card|
+|`/collection/is_valid`|token, deck_name||true or false|
+|`/collection/set_main_deck`|token, deck_name||main deck after setting|
 
 - All of api functions must be called with GET method.
 - The result of api functions is a "Response" Object.
