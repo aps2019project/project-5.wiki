@@ -16,7 +16,7 @@
 |URL|required parameters|optional parameters|success response data|
 |---|-------------------|-------------------|---------------------|
 |`/collection/search`|token|search, type|list of cards as set|
-|`/collection/create_deck`||search, type|created deck|
+|`/collection/create_deck`|token, name|search, type|created deck|
 |`/collection/add_card_to_deck`|token, deck_name, card_name||deck after adding card|
 |`/collection/get_deck`|token, deck_name||requested deck|
 |`/collection/remove_deck`|token, deck_name, card_name||logged in user|
