@@ -30,6 +30,7 @@
 |`/battle/request`|token, match_mode||null or playing match|
 |`/battle/cancel_request`|token||null|
 |`/battle/select_card`|token, match_token, card_id||playing match|
+|`/battle/get_match`|token, match_token||requested match|
 |`/battle/insert`|token, match_token, x, y||playing match|
 |`/battle/move`|token, match_token, x, y||playing match|
 |`/battle/insert`|token, match_token, x, y||playing match|
