@@ -24,6 +24,18 @@
 |`/collection/is_valid`|token, deck_name||true or false|
 |`/collection/set_main_deck`|token, deck_name||main deck after setting|
 
+### Battle functions:
+|URL|required parameters|optional parameters|success response data|
+|---|-------------------|-------------------|---------------------|
+|`/battle/request`|token, match_mode||null or playing match|
+|`/battle/cancel_request`|token||null|
+|`/battle/select_card`|token, match_token, card_id||playing match|
+|`/battle/insert`|token, match_token, x, y||playing match|
+|`/battle/move`|token, match_token, x, y||playing match|
+|`/battle/insert`|token, match_token, x, y||playing match|
+|`/battle/attack`|token, match_token, x, y||-1 for error, 1 for attack without counter attack, 2 for attack with counter attack|
+
+
 - All of api functions must be called with GET method.
 - The result of api functions is a "Response" Object.
 - All of api functions except login and sign_up need token for user authentication.
