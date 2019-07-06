@@ -16,6 +16,10 @@
 |URL|required parameters|optional parameters|success response data|
 |---|-------------------|-------------------|---------------------|
 |`/collection/search`|token|search, type|list of cards as set|
+|`/collection/create_deck`||search, type|created deck|
+|`/collection/add_card_to_deck`|token, deck_name, card_name||deck after adding card|
+|`/collection/get_deck`|token, deck_name||requested deck|
+|`/collection/remove_deck`|token, deck_name, card_name||logged in user|
 
 - All of api functions must be called with GET method.
 - The result of api functions is a "Response" Object.
